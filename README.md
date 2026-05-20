@@ -1,6 +1,6 @@
 
 
-# Cinesphere Hub
+# CinéLux
 
 ## Local setup
 
