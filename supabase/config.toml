@@ -1,0 +1,4 @@
+project_id = "jvbvhgxiucebvfvnvigo"
+
+[functions.tmdb]
+verify_jwt = false
